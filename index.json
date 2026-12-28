@@ -2,6 +2,13 @@
  "version": 1,
  "structures": [
   {
+   "id": "arbol1",
+   "name": "Arbol1",
+   "category": "Otros",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/arbol1.png?v=0320b03faa61",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/arbol1.bp"
+  },
+  {
    "id": "cabana_del_mysterio",
    "name": "Cabaña del misterio",
    "category": "Casas",

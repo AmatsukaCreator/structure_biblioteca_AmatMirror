@@ -91,6 +91,13 @@
    "category": "Rocas",
    "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_71.png?v=50775c0fa331",
    "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_71.bp"
+  },
+  {
+   "id": "table_rock_overgrown_80",
+   "name": "Table Rock Overgrown 80",
+   "category": "Otros",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_80.png?v=0b681cb1f030",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_80.bp"
   }
  ]
 }

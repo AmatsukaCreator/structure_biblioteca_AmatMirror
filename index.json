@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "structures": [
+  {
+   "id": "cabana_del_mysterio",
+   "name": "Cabaña del misterio",
+   "category": "Casas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/cabana_del_mysterio.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/Cabana%20del%20mysterio.litematic"
+  },
+  {
+   "id": "table_rock_overgrown_7",
+   "name": "Table Rock Overgrown 7",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_7.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_7.bp"
+  },
+  {
+   "id": "table_rock_overgrown_8",
+   "name": "Table Rock Overgrown 8",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_8.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_8.bp"
+  },
+  {
+   "id": "table_rock_overgrown_9",
+   "name": "Table Rock Overgrown 9",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_9.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_9.bp"
+  },
+  {
+   "id": "table_rock_overgrown_63",
+   "name": "Table Rock Overgrown 63",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_63.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_63.bp"
+  },
+  {
+   "id": "table_rock_overgrown_64",
+   "name": "Table Rock Overgrown 64",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_64.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_64.bp"
+  },
+  {
+   "id": "table_rock_overgrown_65",
+   "name": "Table Rock Overgrown 65",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_65.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_65.bp"
+  },
+  {
+   "id": "table_rock_overgrown_66",
+   "name": "Table Rock Overgrown 66",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_66.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_66.bp"
+  },
+  {
+   "id": "table_rock_overgrown_67",
+   "name": "Table Rock Overgrown 67",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_67.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_67.bp"
+  },
+  {
+   "id": "table_rock_overgrown_68",
+   "name": "Table Rock Overgrown 68",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_68.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_68.bp"
+  },
+  {
+   "id": "table_rock_overgrown_69",
+   "name": "Table Rock Overgrown 69",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_69.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_69.bp"
+  },
+  {
+   "id": "table_rock_overgrown_70",
+   "name": "Table Rock Overgrown 70",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_70.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_70.bp"
+  },
+  {
+   "id": "table_rock_overgrown_71",
+   "name": "Table Rock Overgrown 71",
+   "category": "Rocas",
+   "preview": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/previews/table_rock_overgrown_71.png",
+   "downloadUrl": "https://raw.githubusercontent.com/AmatsukaCreator/structure_biblioteca_AmatMirror/main/Estructuras/table_rock_overgrown_71.bp"
+  }
+ ]
+}
